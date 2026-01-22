@@ -1,0 +1,27 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "Full blog content..."
+    },
+    {
+      "title": "Fear",
+      "description": "Afraid",
+      "content": "Fear is separate from family?\n",
+      "coverImage": "https://wpengine.com/wp-content/uploads/2021/05/optimize-images-1024x681.jpg",
+      "category": [
+        "IT"
+      ],
+      "date": "2026-01-21T07:28:25.497Z",
+      "id": 2
+    }
+  ]
+}
